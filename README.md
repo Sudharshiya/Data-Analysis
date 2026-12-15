@@ -137,4 +137,3 @@ A practical project setting up and administering SQL Server 2022 in a VMware Win
 ## Author
 
 **Sudharshiya Ganesan**
-[LinkedIn](https://www.linkedin.com/in/sudharshiya) | [GitHub](https://github.com/Sudharshiya)
